@@ -1,0 +1,4 @@
+id_venta,producto,cantidad,precio_unitario,total
+1,Manzanas,5,2.10,10.50
+2,Naranjas,3,2.40,7.20
+3,Peras,4,1.90,7.60
